@@ -1,1 +1,1 @@
-Hurray you won 5000 Dollar, click here: Evil.com
+Hurray you won 5000 Dollar, click here: www.evil.com
